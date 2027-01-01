@@ -1,28 +1,28 @@
 class Craftbag < Formula
   desc "Discover and load Agent Skills for CLI and MCP hosts"
   homepage "https://github.com/craftbag/craftbag"
-  version "0.9.0"
+  version "0.10.0"
   license "Apache-2.0 OR MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/craftbag/craftbag/releases/download/v0.9.0/craftbag-aarch64-apple-darwin.tar.xz"
-      sha256 "5b47cb12443f439301fe6ca6068339ed9c908e648f913970cb9eae81a3fc370a"
+      url "https://github.com/craftbag/craftbag/releases/download/v0.10.0/craftbag-aarch64-apple-darwin.tar.xz"
+      sha256 "f5c888e56c570feb56c7266534ea837919c76afa740f19c215ff3262b9c68d85"
     end
     on_intel do
-      url "https://github.com/craftbag/craftbag/releases/download/v0.9.0/craftbag-x86_64-apple-darwin.tar.xz"
-      sha256 "a3406023c70fb8c457b95f07d576a0b80198c829d08e2329bed13bdbdbb28b96"
+      url "https://github.com/craftbag/craftbag/releases/download/v0.10.0/craftbag-x86_64-apple-darwin.tar.xz"
+      sha256 "0d835de105e8796e9ff07688a4089fe05b02152453fffdd0d30f4cfaa7fec9c3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/craftbag/craftbag/releases/download/v0.9.0/craftbag-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "286bd63b455083f558f4d98f3b5003d04da6d32e9bd68728d738d59162e0d90b"
+      url "https://github.com/craftbag/craftbag/releases/download/v0.10.0/craftbag-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "dab74fbcd6c9296f49e19b9352ad4086320e3007066ba3b40c0294440210ad08"
     end
     on_intel do
-      url "https://github.com/craftbag/craftbag/releases/download/v0.9.0/craftbag-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0564ae45b1cb1e6d42b64e6a7d1af9b54b0ece8fb1c9f31beaca45cdd7821c41"
+      url "https://github.com/craftbag/craftbag/releases/download/v0.10.0/craftbag-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ed8aa927e7a1c0d1976cce3502842dfb28f510506aabbaae0c6ba99a5b076a10"
     end
   end
 
